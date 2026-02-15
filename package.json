@@ -1,0 +1,31 @@
+{
+  "name": "@oupi/sdk",
+  "version": "1.0.0",
+  "description": "Official OUPI SDK for JavaScript/TypeScript - Unified access to 40+ AI models",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist/", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["oupi", "ai", "api", "llm", "gpt", "claude", "gemini", "deepseek", "sdk", "openai-compatible"],
+  "author": "OUPI Technologies SAS <dev@oupi.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oupi-tech/oupi-js"
+  },
+  "homepage": "https://docs.oupi.ai",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  }
+}
